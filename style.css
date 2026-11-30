@@ -303,3 +303,31 @@ body[data-pg=index] .home-hero.hero2,.home-hero.hero2{grid-template-columns:1.1f
 @media(max-width:520px){.rdy-grid{gap:9px;padding:12px 10px 20px}.rdy-tile{border-radius:15px;margin-bottom:6px;box-shadow:inset 2px 2px 0 #ffffffcc,0 6px 0 var(--edge),4px 10px 12px #3a232630}.rdy-tile .rdy-ico{font-size:22px}.rdy-tile:active,.rdy-tile.press{transform:translateY(5px)}}
 @media(max-width:360px){.rdy-tile{aspect-ratio:auto;min-height:86px}}
 @media(prefers-reduced-motion:reduce){.rdy-tile,.rdy-tile:active{transition:none}.rdy-tile:hover{transform:none}}
+
+/* Homepage hit-on-sale shoe photo slider */
+.hs-sec{padding-top:36px;padding-bottom:28px}
+.hs-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.hs-head h2{margin:0 0 8px}
+.hs-head .lead{margin:0;max-width:38em}
+.hs-arrows{display:flex;gap:8px;flex:none;margin-bottom:4px}
+.hs-prev,.hs-next{width:44px;height:44px;border-radius:50%;border:1.5px solid #f3c4c0;background:#fffaf7;color:var(--acc);font-size:28px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0 0 4px}
+.hs-prev:hover,.hs-next:hover,.hs-prev:focus-visible,.hs-next:focus-visible{background:var(--acc);color:#fff;border-color:var(--acc);outline:none}
+.hs-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.hs-track:focus-visible{outline:3px solid #c13a5a;outline-offset:4px;border-radius:16px}
+.hs-card{flex:0 0 72%;max-width:240px;scroll-snap-align:start;background:#fffaf7;border:1.5px solid #f3c4c0;border-radius:22px;box-shadow:0 8px 24px #3a232614;overflow:hidden;min-width:0}
+.hs-card .hs-go{display:flex;flex-direction:column;height:100%;padding:12px 12px 14px;text-decoration:none;color:inherit}
+.hs-pic{position:relative;width:100%;aspect-ratio:1/1;background:#fff;border-radius:16px;overflow:hidden}
+.hs-pic::after{content:"👟";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:42px;opacity:.35;pointer-events:none}
+.hs-pic img.pi{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;background:#fff;padding:8px;display:block}
+.hs-pic img.pi.broken{display:none}
+.hs-badge{position:absolute;z-index:2;top:8px;left:8px;background:var(--acc);color:#fff;font-weight:700;font-size:12px;line-height:1;padding:5px 8px;border-radius:999px}
+.hs-brand{margin-top:10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.hs-nm{font-size:15px;font-weight:600;margin:2px 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.4em;line-height:1.25}
+.hs-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 0}
+.hs-price .pr{font-size:20px}
+.hs-store{font-size:12px;color:var(--mut);margin-top:2px}
+.hs-cta{margin-top:10px;text-align:center;pointer-events:none;width:100%;box-sizing:border-box}
+.hs-card:hover{box-shadow:0 12px 28px #3a23261f}
+@media(min-width:700px){.hs-card{flex-basis:220px;max-width:240px}}
+@media(max-width:700px){.hs-sec{padding-top:28px;padding-bottom:20px}.hs-arrows{display:none}.hs-head{margin-bottom:14px}.hs-card{flex-basis:68%;max-width:220px;border-radius:18px}}
+@media(prefers-reduced-motion:reduce){.hs-card:hover{box-shadow:0 8px 24px #3a232614}.hs-track{scroll-behavior:auto}}
