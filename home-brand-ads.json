@@ -7,8 +7,7 @@
       "stores": {
         "Supersports": 61
       },
-      "image": "official",
-      "source": "https://hoka.co.th/",
+      "image": "catalog",
       "product": "HOKA Clifton 11 Wide รองเท้าวิ่งผู้หญิง",
       "aff": "https://a.supersports.co.th/r/lOEKl",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/HO229SH200FCTH-0.jpg?v=1785725960"
@@ -19,8 +18,7 @@
       "stores": {
         "Supersports": 114
       },
-      "image": "official",
-      "source": "https://www.supersports.co.th/",
+      "image": "catalog",
       "product": "ADIDAS Hyperboost Run รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/M8opK",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/AD001SH545FHTH-0.jpg?v=1791279394"
@@ -31,8 +29,7 @@
       "stores": {
         "Supersports": 51
       },
-      "image": "official",
-      "source": "https://th.puma.com/",
+      "image": "catalog",
       "product": "PUMA Deviate NITRO Elite 4 รองเท้าวิ่งผู้หญิง",
       "aff": "https://a.supersports.co.th/r/BWE6Q",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/PU097SH467FBTH-0.jpg?v=1781145397"
@@ -43,8 +40,7 @@
       "stores": {
         "Supersports": 109
       },
-      "image": "official",
-      "source": "https://www.newbalance.co.th/",
+      "image": "catalog",
       "product": "NEW BALANCE 1080v15 2E รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/3l9P8",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/NE081SH335EUTH-0.jpg?v=1768293482"
@@ -55,8 +51,7 @@
       "stores": {
         "Supersports": 170
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "NIKE Structure 26 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/RDYOj",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/NI083SH092FETH-0.jpg?v=1784015905"
@@ -67,8 +62,7 @@
       "stores": {
         "Supersports": 111
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "FILA Mach V2 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/8l6Yo",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/FI039SH188FITH-0.jpg?v=1792575468"
@@ -79,8 +73,7 @@
       "stores": {
         "Supersports": 104
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "SKECHERS Go Run Now รองเท้าวิ่งผู้หญิง",
       "aff": "https://a.supersports.co.th/r/bm1w7",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/SK108SH203FBTH-0.jpg?v=1779936600"
@@ -91,8 +84,7 @@
       "stores": {
         "Supersports": 92
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "ASICS Gel-Cumulus 28 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/V6KGl",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/AS206SH266FATH-0.jpg?v=1778560535"
@@ -103,8 +95,7 @@
       "stores": {
         "Supersports": 81
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "REEBOK Cityride 2 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/0ke7B",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/RE099SH622FCTH-0.jpg?v=1782873465"
@@ -115,8 +106,7 @@
       "stores": {
         "Supersports": 52
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "ON RUNNING Cloudrunner 3 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/EbPmO",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/ON497SH710FGTH-0.jpg?v=1789639429"
@@ -127,8 +117,7 @@
       "stores": {
         "ANTA": 41
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "ANTA Sports Running Shoes Men",
       "aff": "https://antasea.pxf.io/6kLG4b",
       "catalog_image": "https://img.myshopline.com/image/store/1768530720220/bd-112625545-8-01.jpg?w=800&h=800"
@@ -139,8 +128,7 @@
       "stores": {
         "Supersports": 37
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "SPIKE Devil Run รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/K8d0O",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/SP696SH637FCTH-0.jpg?v=1782969955"
@@ -151,8 +139,7 @@
       "stores": {
         "Supersports": 36
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "SAUCONY Kinvara 16 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/wmqb0",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/SA105SH755ETTH-0.jpg?v=1766120261"
@@ -163,8 +150,7 @@
       "stores": {
         "Supersports": 24
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "UNDER ARMOUR Infinite Pro 2 รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/rwWoA",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/UN127SH951EITH-0.jpg?v=1743475255"
@@ -175,8 +161,7 @@
       "stores": {
         "Supersports": 22
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "MERRELL Nova 4 รองเท้าวิ่งเทรลผู้ชาย",
       "aff": "https://a.supersports.co.th/r/bmKVJ",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/ME189SH204FCTH-0.jpg?v=1782125393"
@@ -187,8 +172,7 @@
       "stores": {
         "Supersports": 8
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "K-SWISS Viento รองเท้าวิ่งผู้หญิง",
       "aff": "https://a.supersports.co.th/r/7EBW9",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/KS060SH806FFTH-0.jpg?v=1787306234"
@@ -199,8 +183,7 @@
       "stores": {
         "Supersports": 7
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "COLUMBIA Konos Flash™ รองเท้าวิ่งเทรลผู้ชาย",
       "aff": "https://a.supersports.co.th/r/xpMJM",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/CO399SH813FCTH-0.jpg?v=1782729620"
@@ -211,8 +194,7 @@
       "stores": {
         "Supersports": 3
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "ENERGETICS Elexir XIII รองเท้าวิ่งผู้ชาย",
       "aff": "https://a.supersports.co.th/r/qErJz",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/EN714SH663FFTH-0.jpg?v=1787129612"
@@ -223,8 +205,7 @@
       "stores": {
         "Supersports": 1
       },
-      "image": "catalog-fallback",
-      "source": "",
+      "image": "catalog",
       "product": "NNORMAL KJERAG 01 รองเท้าวิ่งเทรลสำหรับผู้ชายและผู้หญิง",
       "aff": "https://a.supersports.co.th/r/GkGal",
       "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/N1ZKGM1-004-0_page1.jpg?v=1788497085"

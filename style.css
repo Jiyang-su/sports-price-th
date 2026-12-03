@@ -348,7 +348,6 @@ body[data-pg=index] .home-hero.hero2,.home-hero.hero2{grid-template-columns:1.1f
 .hb-img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
 .hb-img.hb-prod{object-fit:contain;padding:14px;background:#fff}
 .hb-img.broken{display:none}
-.hb-tag{position:absolute;z-index:2;left:10px;bottom:10px;background:#3a2326cc;color:#fff;font-size:10.5px;line-height:1;padding:5px 8px;border-radius:999px}
 .hb-info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
 .hb-brand{font-size:18px;font-weight:700;color:var(--fg)}
 .hb-nm{font-size:13px;color:var(--mut);min-height:2.5em;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
