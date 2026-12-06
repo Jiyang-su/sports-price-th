@@ -25,14 +25,14 @@
     },
     {
       "brand": "PUMA",
-      "links": 51,
+      "links": 54,
       "stores": {
-        "Supersports": 51
+        "Supersports": 54
       },
       "image": "catalog",
-      "product": "PUMA Deviate NITRO Elite 4 รองเท้าวิ่งผู้หญิง",
-      "aff": "https://a.supersports.co.th/r/BWE6Q",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/PU097SH467FBTH-0.jpg?v=1781145397"
+      "product": "PUMA Deviate NITRO Elite 4 รองเท้าวิ่งผู้ชาย",
+      "aff": "https://a.supersports.co.th/r/XJxV0",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/PU097SH466FBTH-0.jpg?v=1781145367"
     },
     {
       "brand": "NEW BALANCE",
@@ -64,14 +64,14 @@
       },
       "image": "catalog",
       "product": "FILA Mach V2 รองเท้าวิ่งผู้ชาย",
-      "aff": "https://a.supersports.co.th/r/8l6Yo",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/FI039SH188FITH-0.jpg?v=1792575468"
+      "aff": "https://a.supersports.co.th/r/d5Rez",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/FI039SH805FETH-0.jpg?v=1787218535"
     },
     {
       "brand": "SKECHERS",
-      "links": 104,
+      "links": 106,
       "stores": {
-        "Supersports": 104
+        "Supersports": 106
       },
       "image": "catalog",
       "product": "SKECHERS Go Run Now รองเท้าวิ่งผู้หญิง",
@@ -85,15 +85,15 @@
         "Supersports": 92
       },
       "image": "catalog",
-      "product": "ASICS Gel-Cumulus 28 รองเท้าวิ่งผู้ชาย",
-      "aff": "https://a.supersports.co.th/r/V6KGl",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/AS206SH266FATH-0.jpg?v=1778560535"
+      "product": "ASICS GT-2000 14 ATC รองเท้าวิ่งผู้ชาย",
+      "aff": "https://a.supersports.co.th/r/7E0O8",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/AS206SH265FATH-0.jpg?v=1778560509"
     },
     {
       "brand": "REEBOK",
-      "links": 81,
+      "links": 82,
       "stores": {
-        "Supersports": 81
+        "Supersports": 82
       },
       "image": "catalog",
       "product": "REEBOK Cityride 2 รองเท้าวิ่งผู้ชาย",
@@ -108,8 +108,8 @@
       },
       "image": "catalog",
       "product": "ON RUNNING Cloudrunner 3 รองเท้าวิ่งผู้ชาย",
-      "aff": "https://a.supersports.co.th/r/EbPmO",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/ON497SH710FGTH-0.jpg?v=1789639429"
+      "aff": "https://a.supersports.co.th/r/xplE9",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/ON497SH532FCTH-0.jpg?v=1784020727"
     },
     {
       "brand": "ANTA",
@@ -130,8 +130,8 @@
       },
       "image": "catalog",
       "product": "SPIKE Devil Run รองเท้าวิ่งผู้ชาย",
-      "aff": "https://a.supersports.co.th/r/K8d0O",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/SP696SH637FCTH-0.jpg?v=1782969955"
+      "aff": "https://a.supersports.co.th/r/bmKJl",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/SP696SH638FCTH-0.jpg?v=1782969933"
     },
     {
       "brand": "SAUCONY",
@@ -146,9 +146,9 @@
     },
     {
       "brand": "UNDER ARMOUR",
-      "links": 24,
+      "links": 25,
       "stores": {
-        "Supersports": 24
+        "Supersports": 25
       },
       "image": "catalog",
       "product": "UNDER ARMOUR Infinite Pro 2 รองเท้าวิ่งผู้ชาย",
@@ -162,9 +162,9 @@
         "Supersports": 22
       },
       "image": "catalog",
-      "product": "MERRELL Nova 4 รองเท้าวิ่งเทรลผู้ชาย",
-      "aff": "https://a.supersports.co.th/r/bmKVJ",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/ME189SH204FCTH-0.jpg?v=1782125393"
+      "product": "MERRELL Vapor Glove 7 รองเท้าวิ่งเทรลผู้หญิง",
+      "aff": "https://a.supersports.co.th/r/DW65P",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/ME189SH376FFTH-0.jpg?v=1787026893"
     },
     {
       "brand": "K-SWISS",
