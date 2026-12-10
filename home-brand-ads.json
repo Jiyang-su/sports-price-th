@@ -14,9 +14,9 @@
     },
     {
       "brand": "ADIDAS",
-      "links": 114,
+      "links": 118,
       "stores": {
-        "Supersports": 114
+        "Supersports": 118
       },
       "image": "catalog",
       "product": "ADIDAS Hyperboost Run รองเท้าวิ่งผู้ชาย",
@@ -25,9 +25,9 @@
     },
     {
       "brand": "PUMA",
-      "links": 54,
+      "links": 56,
       "stores": {
-        "Supersports": 54
+        "Supersports": 56
       },
       "image": "catalog",
       "product": "PUMA Deviate NITRO Elite 4 รองเท้าวิ่งผู้ชาย",
@@ -36,9 +36,9 @@
     },
     {
       "brand": "NEW BALANCE",
-      "links": 109,
+      "links": 112,
       "stores": {
-        "Supersports": 109
+        "Supersports": 112
       },
       "image": "catalog",
       "product": "NEW BALANCE 1080v15 2E รองเท้าวิ่งผู้ชาย",
@@ -47,9 +47,9 @@
     },
     {
       "brand": "NIKE",
-      "links": 170,
+      "links": 174,
       "stores": {
-        "Supersports": 170
+        "Supersports": 174
       },
       "image": "catalog",
       "product": "NIKE Structure 26 รองเท้าวิ่งผู้ชาย",
@@ -69,9 +69,9 @@
     },
     {
       "brand": "SKECHERS",
-      "links": 106,
+      "links": 108,
       "stores": {
-        "Supersports": 106
+        "Supersports": 108
       },
       "image": "catalog",
       "product": "SKECHERS Go Run Now รองเท้าวิ่งผู้หญิง",
@@ -80,9 +80,9 @@
     },
     {
       "brand": "ASICS",
-      "links": 92,
+      "links": 96,
       "stores": {
-        "Supersports": 92
+        "Supersports": 96
       },
       "image": "catalog",
       "product": "ASICS GT-2000 14 ATC รองเท้าวิ่งผู้ชาย",
@@ -124,9 +124,9 @@
     },
     {
       "brand": "SPIKE",
-      "links": 37,
+      "links": 38,
       "stores": {
-        "Supersports": 37
+        "Supersports": 38
       },
       "image": "catalog",
       "product": "SPIKE Devil Run รองเท้าวิ่งผู้ชาย",
@@ -190,14 +190,14 @@
     },
     {
       "brand": "ENERGETICS",
-      "links": 3,
+      "links": 4,
       "stores": {
-        "Supersports": 3
+        "Supersports": 4
       },
       "image": "catalog",
-      "product": "ENERGETICS Elexir XIII รองเท้าวิ่งผู้ชาย",
-      "aff": "https://a.supersports.co.th/r/qErJz",
-      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/EN714SH663FFTH-0.jpg?v=1787129612"
+      "product": "ENERGETICS OZ+ รองเท้าวิ่งผู้ชาย",
+      "aff": "https://a.supersports.co.th/r/V6OMx",
+      "catalog_image": "https://cdn.shopify.com/s/files/1/0862/6559/4144/files/EN714SH940FITH-0.jpg?v=1794372245"
     },
     {
       "brand": "REV EDITION",
